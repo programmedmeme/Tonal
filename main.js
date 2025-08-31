@@ -4,7 +4,7 @@ let stream, audioContext, source, analyser, timeData;
 let status = document.getElementById('statusMessage');
 let btn = document.getElementById('mainButton');
 
-let graph;
+let graph; //thing
 
 btn.onclick = async () => {
     try {
